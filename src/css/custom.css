@@ -1,0 +1,76 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #2e8555;
+  --ifm-color-primary-dark: #29784c;
+  --ifm-color-primary-darker: #277148;
+  --ifm-color-primary-darkest: #205d3b;
+  --ifm-color-primary-light: #33925d;
+  --ifm-color-primary-lighter: #359962;
+  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #25c2a0;
+  --ifm-color-primary-dark: #21af90;
+  --ifm-color-primary-darker: #1fa588;
+  --ifm-color-primary-darkest: #1a8870;
+  --ifm-color-primary-light: #29d5b0;
+  --ifm-color-primary-lighter: #32d8b4;
+  --ifm-color-primary-lightest: #4fddbf;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Violet's MIS Lab — Design System */
+
+:root {
+  --ifm-color-primary: #73558c;
+  --ifm-color-primary-dark: #674c7e;
+  --ifm-color-primary-darker: #614777;
+  --ifm-color-primary-darkest: #503b62;
+  --ifm-color-primary-light: #806499;
+  --ifm-color-primary-lighter: #886e9f;
+  --ifm-color-primary-lightest: #a18bb5;
+
+  --ifm-font-family-base:
+    -apple-system, BlinkMacSystemFont,
+    "Noto Sans TC", sans-serif;
+
+  --ifm-heading-font-weight: 650;
+  --ifm-border-radius: 8px;
+}
+
+/* Dark mode */
+[data-theme='dark'] {
+  --ifm-color-primary: #bba3d2;
+  --ifm-color-primary-dark: #aa8bc7;
+  --ifm-color-primary-darker: #9f7cbe;
+  --ifm-color-primary-darkest: #8058a4;
+  --ifm-color-primary-light: #ccb9dd;
+  --ifm-color-primary-lighter: #d6c6e3;
+  --ifm-color-primary-lightest: #eee6f5;
+}
+
+/* Article typography */
+.markdown {
+  line-height: 1.85;
+}
+
+.markdown h2 {
+  margin-top: 2.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.markdown table {
+  display: table;
+  width: 100%;
+}
