@@ -50,23 +50,9 @@ projectName: 'violet-mis-lab',
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+            'https://github.com/violet720/violet-mis-lab/edit/main/',
         },
-        blog: {
-          showReadingTime: true,
-          feedOptions: {
-            type: ['rss', 'atom'],
-            xslt: true,
-          },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-          // Useful options to enforce blogging best practices
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
-        },
+        blog: false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -78,7 +64,6 @@ projectName: 'violet-mis-lab',
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       // Replace with your project's social card
-      image: 'img/docusaurus-social-card.jpg',
       colorMode: {
         respectPrefersColorScheme: true,
       },
@@ -86,10 +71,6 @@ projectName: 'violet-mis-lab',
  
 navbar: {
   title: "Violet's MIS Lab",
-  logo: {
-    alt: "Violet's MIS Lab Logo",
-    src: 'img/logo.svg',
-  },
   items: [
     {
       type: 'docSidebar',
@@ -98,8 +79,8 @@ navbar: {
       label: 'MIS 知識庫',
     },
     {
-      to: '/blog',
-      label: '學習紀錄',
+      to: '/docs/research-notes',
+      label: '研究筆記',
       position: 'left',
     },
     {
