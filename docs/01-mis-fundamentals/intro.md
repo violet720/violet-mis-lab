@@ -102,9 +102,9 @@ slug: /mis-intro
 
 ## 五、IS 和 MIS 有什麼差別？
 
-**Information System（IS，資訊系統）**是較廣義的概念，涵蓋不同場域中用來蒐集、處理、儲存與傳遞資訊的系統。
+Information System（IS，資訊系統）是較廣義的概念，涵蓋不同場域中用來蒐集、處理、儲存與傳遞資訊的系統。
 
-**Management Information Systems（MIS，管理資訊系統）**則特別強調資訊科技如何與組織及管理活動結合，以支援營運、管理、協調與決策。
+Management Information Systems（MIS，管理資訊系統）則特別強調資訊科技如何與組織及管理活動結合，以支援營運、管理、協調與決策。
 
 「MIS」在不同語境也可能指：
 
