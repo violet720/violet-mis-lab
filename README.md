@@ -8,7 +8,7 @@
 
 ## About｜專案簡介
 
-Violet's MIS Lab 是一個以中文為主的個人資訊管理（Management Information Systems, MIS）學習與知識整理平台。
+Violet's MIS Lab 是一個個人資訊管理（Management Information Systems, MIS）學習與知識整理平台。
 
 從公共行政的組織與管理視角出發，我希望進一步理解資訊科技如何改善組織流程、協助決策，以及促進不同專業角色之間的溝通。
 
